@@ -1,0 +1,238 @@
+*{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    border:border-box;
+    color:white;
+}
+
+.navbar{
+    background-color:#001420;
+    height:60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+.logo{
+    height: 50px;
+}
+
+img:hover{
+    border:1.5px solid white;
+    border-radius: 5%;
+}
+
+.border{
+    border: 1.5px solid transparent;
+}
+
+.border:hover{
+    border:1.5px solid white;
+    border-radius: 5%;
+}
+
+.add-logo{
+    display:flex;
+}
+
+/**box2**/
+.add-first{
+    color: #cccccc;
+    font-size: 0.85rem;
+    margin-left: 20px;
+}
+
+.add-second{
+    font-size: 1rem;
+}
+
+/**box3**/
+.search-select{
+    color:black;
+    border-bottom-left-radius: 15%;
+    border-top-left-radius: 15%;
+    background-color: #f3f3f3;
+    width:50px;
+    text-align: center;
+    border:none;
+}
+
+.nav-search{
+    display:flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background-color: orange;
+    width:620px;
+    height:40px;
+    border-radius: 6px;
+    align-items: stretch;
+}
+
+.nav-search:hover{
+    border: 2px solid orange;
+}
+
+.search-input{
+    width:100%;
+    font-size: 1rem;
+    border:none;
+}
+
+.search-icon{
+    display:flex;
+    width:45px;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.2rem;
+    background-color: #febd68;
+    color:#0f1111;
+}
+
+/**box4**/
+span{
+    font-size:0.8rem;
+}
+
+.nav-weight{
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+/**box5**/
+.cart{
+    display:flex;
+    align-items: center;
+}
+
+.cart-logo{
+    font-size: 1.5rem;
+}
+
+
+/**panel**/
+.panel{
+    background-color: #222f3d;
+    height:40px;
+    display:flex;
+    align-items: center;
+}
+
+.panel-all{
+    display:flex;
+}
+
+.panel-option p{
+    display:inline;
+    margin-left: 30px;
+}
+
+
+/**hero_section**/
+.hero-section{
+    background-image: url('hero_section.jpg');
+    background-size: cover;
+    height:300px;
+}
+
+/**different sections**/
+.box{
+    height:388px;
+    width:306px;
+    padding:20px 0px 15px; 
+    /* border:2px solid black; */
+    background-color:white;
+}
+
+.box h2{
+    color:black;
+}
+
+.diff_boxes{
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #e2e7e6;;
+}
+
+.box_img{
+    height:300px;
+}
+
+/**footer**/
+footer{
+    margin-top: 15px;
+}
+
+.panel01{
+    width:100%;
+    height:190px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border-top: 0.5px solid black;
+    border-bottom: 1px solid black;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.signin{
+    width: 150px;
+    height:30px;
+    background-color: #febd68;
+    color:#0f1111;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.panel02{
+    width:100%;
+    height:50px;
+    background-color:#222f3d;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 0.85rem;
+}
+
+.panel03{
+    height:250px;
+    width:100%;
+    padding:15px;
+    background-color: #001420;
+    display: flex;
+    justify-content: space-around;
+}
+
+li{
+    font-size: 0.85rem;
+    list-style:none;
+    margin-top: 15px;
+}
+
+.panel04{
+    height:50px;
+    width:100%;
+    padding:15px;
+    border-top:1px solid black;
+    background-color: #001420;
+    display: flex;
+    justify-content: center; 
+    align-items: center;   
+}
+select{
+    margin-left: 10px;
+    border-radius: 10%;
+    color: #001420;
+}
+
+.panel05{
+    height:30px;
+    border-top:1px solid black;
+    background-color: #001420;
+    font-size: 0.85rem;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+}
